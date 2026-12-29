@@ -4,6 +4,8 @@ Runnable Python examples for the Browserless MCP server, using `llama-index-tool
 
 ## Setup
 
+Requires Python 3.12 or newer.
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
